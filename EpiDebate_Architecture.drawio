@@ -1,0 +1,406 @@
+<mxfile host="app.diagrams.net" modified="2026-04-12T12:00:00.000Z" agent="EpiDebate" version="26.0">
+  <diagram id="epidebate-arch" name="EpiDebate Architecture">
+    <mxGraphModel dx="2200" dy="1600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2400" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ===== TITLE ===== -->
+        <mxCell id="title" value="EpiDebate — Phase-Specific Multi-Agent Debate Architecture" style="text;html=1;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#1a1a2e;" vertex="1" parent="1">
+          <mxGeometry x="400" y="10" width="800" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Breaking Martingale Convergence via 17 Epistemic Frameworks · Phase-Specific EDWS Topology · Professor Adversarius · EQM Aggregation" style="text;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#555;" vertex="1" parent="1">
+          <mxGeometry x="250" y="45" width="1100" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- ===== INPUT (IDE / MCP / Temporal) ===== -->
+        <mxCell id="input_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="80" width="1640" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="input_label" value="Layer 1: INPUT" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a1a2e;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="85" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ide" value="IDE Assistants&lt;br&gt;(Cline · Cursor · Copilot)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="110" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp" value="MCP Tool API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="110" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="temporal_engine" value="Temporal.io&lt;br&gt;Workflow Engine&lt;br&gt;(durable execution,&lt;br&gt;retry, replay)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="370" y="100" width="120" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="debate_req" value="DebateRequest&lt;br&gt;{Problem, Domain, SessionID}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="110" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="liteLLM" value="LiteLLM&lt;br&gt;(OpenAI Compatible)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="110" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="models" value="Nemotron Family&lt;br&gt;Nano 30B (agents) · Super (judge)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1510" y="110" width="150" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Input -->
+        <mxCell id="a_ide_mcp" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="ide" target="mcp" parent="1" />
+        <mxCell id="a_mcp_temp" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="mcp" target="temporal_engine" parent="1" />
+        <mxCell id="a_temp_req" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="temporal_engine" target="debate_req" parent="1" />
+        <mxCell id="a_lite_model" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="liteLLM" target="models" parent="1" />
+
+        <!-- ===== ORCHESTRATOR ===== -->
+        <mxCell id="orch_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="175" width="1640" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="orch_label" value="Layer 2: ORCHESTRATOR (Nano 30B)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a1a2e;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="280" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complexity" value="Complexity Scoring&lt;br&gt;LLM rates 1-10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="205" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fw_select" value="Framework Selection&lt;br&gt;&lt;4: 5F · 5-7: 10F · &gt;8: 17F" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="200" y="205" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="agent_create" value="Agent Creation&lt;br&gt;Round-robin F assignment&lt;br&gt;PRO/CON/NEUTRAL stance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="390" y="200" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="belief_update" value="Belief Update&lt;br&gt;B_i^t+1 = B_i^t + α·Σ[B_j^t - B_i^t]&lt;br&gt;KL divergence constraint" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="580" y="200" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="phase_control" value="Phase Controller&lt;br&gt;Iterate phases → topology → rounds" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="800" y="205" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sycophancy_ctl" value="Sycophancy Detection&lt;br&gt;4 types: I·C·R·S" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="205" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_check" value="EQM Check&lt;br&gt;After each phase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="205" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Orchestrator flow -->
+        <mxCell id="a_comp_fw" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="complexity" target="fw_select" parent="1" />
+        <mxCell id="a_fw_agent" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="fw_select" target="agent_create" parent="1" />
+        <mxCell id="a_agent_phase" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="agent_create" target="phase_control" parent="1" />
+
+        <!-- ===== PHASE 0: NULL GRAPH ===== -->
+        <mxCell id="p0_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="270" width="1640" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_label" value="Phase 0: Null Graph — Independent Proposals" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#2d6a2d;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="275" width="350" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_null" value="Null Graph&lt;br&gt;(fully disconnected)" style="shape=rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_goroutines" value="17 Goroutines&lt;br&gt;(parallel, no cross-reading)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="305" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_fw" value="Each agent uses&lt;br&gt;its Framework +&lt;br&gt;Epistemic Constraint" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="430" y="305" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_llm" value="LLM Call&lt;br&gt;+ &lt;reasoning&gt; trace&lt;br&gt;+ Embedding" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="620" y="305" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_output" value="Output: 17 Independent Proposals&lt;br&gt;{Content, ReasoningTrace, Embedding, Stance}&lt;br&gt;ArgType = ArgProposal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="300" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_goal" value="Goal: Maximize&lt;br&gt;initial RAD" style="text;html=1;fontSize=10;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#2d6a2d;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="310" width="100" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Phase 0 -->
+        <mxCell id="a_p0_null_go" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#82b366;" edge="1" source="p0_null" target="p0_goroutines" parent="1" />
+        <mxCell id="a_p0_go_fw" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#82b366;" edge="1" source="p0_goroutines" target="p0_fw" parent="1" />
+        <mxCell id="a_p0_fw_llm" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#82b366;" edge="1" source="p0_fw" target="p0_llm" parent="1" />
+        <mxCell id="a_p0_llm_out" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#82b366;" edge="1" source="p0_llm" target="p0_output" parent="1" />
+
+        <!-- ===== PHASE 1: SPARSE RANDOM CALIBRATION ===== -->
+        <mxCell id="p1_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="395" width="1640" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_label" value="Phase 1: Sparse Random k=2 + Anonymization — Read-Only Calibration" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a3a6c;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="450" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_sparse" value="Sparse Random k=2&lt;br&gt;(Fisher-Yates shuffle)" style="shape=rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="425" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_anon" value="Anonymization&lt;br&gt;Remove AgentID,&lt;br&gt;framework identity,&lt;br&gt;style markers" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="420" width="130" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_read" value="Each agent reads&lt;br&gt;2 anonymous peers&lt;br&gt;from Phase 0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="425" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_calib" value="Calibration Prompt&lt;br&gt;changed:false → keep&lt;br&gt;changed:true → must&lt;br&gt;provide justification" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="580" y="420" width="140" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_output" value="Output: Calibrated Proposals (only if changed)&lt;br&gt;{Content, Justification, ReasoningTrace}&lt;br&gt;ArgType = ArgCalibration · If no change → RAD preserved" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="420" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_goal" value="Goal: Epistemic humility&lt;br&gt;without identity sycophancy" style="text;html=1;fontSize=10;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#1a3a6c;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="430" width="150" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Phase 1 -->
+        <mxCell id="a_p1_sparse_anon" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6c8ebf;" edge="1" source="p1_sparse" target="p1_anon" parent="1" />
+        <mxCell id="a_p1_anon_read" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6c8ebf;" edge="1" source="p1_anon" target="p1_read" parent="1" />
+        <mxCell id="a_p1_read_calib" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6c8ebf;" edge="1" source="p1_read" target="p1_calib" parent="1" />
+        <mxCell id="a_p1_calib_out" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#6c8ebf;" edge="1" source="p1_calib" target="p1_output" parent="1" />
+
+        <!-- ===== PHASE 2: PROFESSOR ADVERSARIUS ===== -->
+        <mxCell id="p2_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="520" width="1640" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_label" value="Phase 2: Star Topology — Professor Adversarius (Nano 30B)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#6c1a1a;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="525" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_star" value="Star Topology&lt;br&gt;Hub = Professor&lt;br&gt;Spokes = 17 agents" style="shape=rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="550" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_prof" value="Professor Adversarius&lt;br&gt;(Nano 30B)&lt;br&gt;Receives ALL proposals&lt;br&gt;(fully anonymized)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4b0ad;strokeColor=#b85450;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="545" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_hard" value="Hard Constraints:&lt;br&gt;① ≥2 specific weaknesses&lt;br&gt;② No &quot;agree completely&quot;&lt;br&gt;③ No generic &quot;needs more research&quot;&lt;br&gt;④ Must reference specific parts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4b0ad;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="420" y="540" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_critique" value="Sends critique&lt;br&gt;SEPARATELY to&lt;br&gt;each agent&lt;br&gt;(agent only sees own)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4b0ad;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="650" y="545" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_output" value="Output: Individual Critiques&lt;br&gt;{Content, Weaknesses[], TargetAgentID}&lt;br&gt;ArgType = ArgCritique · AgentID = professor_adversarius" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4b0ad;strokeColor=#b85450;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="550" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_goal" value="Goal: Centralized&lt;br&gt;adversarial pressure&lt;br&gt;by merit, not identity" style="text;html=1;fontSize=10;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#6c1a1a;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="550" width="120" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Phase 2 -->
+        <mxCell id="a_p2_star_prof" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#b85450;" edge="1" source="p2_star" target="p2_prof" parent="1" />
+        <mxCell id="a_p2_prof_hard" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#b85450;" edge="1" source="p2_prof" target="p2_hard" parent="1" />
+        <mxCell id="a_p2_hard_crit" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#b85450;" edge="1" source="p2_hard" target="p2_critique" parent="1" />
+        <mxCell id="a_p2_crit_out" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#b85450;" edge="1" source="p2_critique" target="p2_output" parent="1" />
+
+        <!-- ===== PHASE 3: EDWS RESPONSE ===== -->
+        <mxCell id="p3_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="655" width="1640" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_label" value="Phase 3: EDWS Sparse k=3 — Structured Response (DEFEND/REVISE/CONCEDE)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#4a1a6c;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="660" width="500" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_edws" value="EDWS k=3&lt;br&gt;W=1-CosSim(φ(τi),φ(τj))&lt;br&gt;Connect to 3 most&lt;br&gt;epistemically distant" style="shape=rhombus;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="685" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_input" value="Agent reads:&lt;br&gt;① 3 EDWS peers&lt;br&gt;   (most diverse)&lt;br&gt;② Own critique&lt;br&gt;   from Professor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4c4e0;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="240" y="680" width="130" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_constraints" value="Hard Constraints:&lt;br&gt;DEFEND: keep stance,&lt;br&gt;  stronger evidence&lt;br&gt;REVISE: MUST cite&lt;br&gt;  critique or EDWS insight&lt;br&gt;CONCEDE: MUST explain&lt;br&gt;  FORBIDDEN: &quot;both valid&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4c4e0;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="420" y="675" width="170" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_validate" value="Validation Rules:&lt;br&gt;REVISE must trace to&lt;br&gt;  critique or peer insight&lt;br&gt;CONCEDE must explain&lt;br&gt;No equivocation allowed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4c4e0;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="640" y="680" width="150" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_output" value="Output: DEFEND/REVISE/CONCEDE Responses&lt;br&gt;{Content, Stance, Evidence, Justification}&lt;br&gt;ArgType = ArgResponse · Constraint assigned&lt;br&gt;ECS checks: DEFEND kept stance? REVISE cited? CONCEDE explained?" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4c4e0;strokeColor=#9673a6;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="840" y="680" width="280" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_goal" value="Goal: Diverse input&lt;br&gt;informs decision&lt;br&gt;(Krogh &amp; Vedelsby:&lt;br&gt;maximize Diversity)" style="text;html=1;fontSize=10;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#4a1a6c;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="685" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Phase 3 -->
+        <mxCell id="a_p3_edws_in" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#9673a6;" edge="1" source="p3_edws" target="p3_input" parent="1" />
+        <mxCell id="a_p3_in_const" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#9673a6;" edge="1" source="p3_input" target="p3_constraints" parent="1" />
+        <mxCell id="a_p3_const_val" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#9673a6;" edge="1" source="p3_constraints" target="p3_validate" parent="1" />
+        <mxCell id="a_p3_val_out" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#9673a6;" edge="1" source="p3_validate" target="p3_output" parent="1" />
+
+        <!-- ===== LAYER 4: EQM ===== -->
+        <mxCell id="eqm_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="800" width="1640" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_label" value="Layer 4: Evidence Quality Matrix (EQM)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#6c5a00;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="805" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_res" value="Resilience ×0.4&lt;br&gt;Embedding distance to&lt;br&gt;opposing arguments" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="830" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_breadth" value="Breadth ×0.3&lt;br&gt;LLM-as-Judge&lt;br&gt;(dimensions covered)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="230" y="830" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_quality" value="ArgQuality ×0.2&lt;br&gt;LLM-as-Judge&lt;br&gt;(logical rigor)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="830" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_consist" value="Consistency ×0.1&lt;br&gt;Cosine similarity&lt;br&gt;with own past args" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="560" y="830" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_formula" value="EQM(p) = 0.4·Resilience + 0.3·Breadth + 0.2·ArgQuality + 0.1·Consistency" style="text;html=1;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#6c5a00;align=center;" vertex="1" parent="1">
+          <mxGeometry x="720" y="835" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_filter" value="Filter: EQM &lt; 0.3 → removed from synthesis" style="text;html=1;fontSize=11;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#b85450;align=center;" vertex="1" parent="1">
+          <mxGeometry x="720" y="855" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_metrics" value="Other Metrics:&lt;br&gt;· RAD (convex hull)&lt;br&gt;· EDR (convergence rounds)&lt;br&gt;· ECS (constraint satisfaction)&lt;br&gt;· STI (sycophancy index)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="825" width="150" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- ===== LAYER 5: JUDGE ===== -->
+        <mxCell id="judge_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="905" width="1640" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_label" value="Layer 5: Judge Synthesizer (Nemotron v3 Super)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a1a2e;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="910" width="350" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_input" value="Full Context Input:&lt;br&gt;· Phase 0 Proposals&lt;br&gt;· Phase 1 Calibrations&lt;br&gt;· Phase 2 Critiques&lt;br&gt;· Phase 3 Responses&lt;br&gt;· EQM Scores" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="935" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_rules" value="Mandatory Rules:&lt;br&gt;· Do NOT select winner&lt;br&gt;· Synthesize best elements&lt;br&gt;· Preserve dissenting views&lt;br&gt;· Core Rec HIGH conf only" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="935" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_exec" value="Executive Summary&lt;br&gt;(opinion space)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="410" y="935" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_core" value="Core Recommendations&lt;br&gt;(HIGH conf ≥0.7 only)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="550" y="935" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_conf" value="Confidence Map&lt;br&gt;(per claim)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="935" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_dissent" value="Dissenting Views&lt;br&gt;(minority preserved)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="850" y="935" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_output" value="JudgeVerdict {&lt;br&gt;  ExecutiveSummary,&lt;br&gt;  CoreRecommendations[],&lt;br&gt;  ConfidenceMap{},&lt;br&gt;  DissentingViews[],&lt;br&gt;  Conclusion, Confidence,&lt;br&gt;  EQMAverage, RADScore, ECSScore}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="920" width="190" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Judge -->
+        <mxCell id="a_j_in_rules" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="judge_input" target="judge_rules" parent="1" />
+        <mxCell id="a_j_rules_exec" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666;" edge="1" source="judge_rules" target="judge_exec" parent="1" />
+
+        <!-- ===== 17 FRAMEWORKS TABLE ===== -->
+        <mxCell id="fw_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#999;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="270" width="370" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="fw_label" value="17 Epistemic Frameworks" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a1a2e;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="275" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fw_analytical" value="Analytical (F01-F08)&lt;br&gt;F01 Critical Thinking&lt;br&gt;F02 Design Thinking&lt;br&gt;F03 Six Thinking Hats&lt;br&gt;F04 SCAMPER&lt;br&gt;F05 Systems Thinking&lt;br&gt;F06 Lateral Thinking&lt;br&gt;F07 First Principles&lt;br&gt;F08 SWOT + Cross" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="300" width="170" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="fw_subversive" value="Subversive (F09-F12)&lt;br&gt;F09 Inversion&lt;br&gt;F10 Bayesian&lt;br&gt;F11 Pre-Mortem&lt;br&gt;F12 Devil's Advocate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="300" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="fw_generative" value="Generative (F13-F17)&lt;br&gt;F13 Socratic&lt;br&gt;F14 Analogical&lt;br&gt;F15 Scenario Planning&lt;br&gt;F16 Root Cause Analysis&lt;br&gt;F17 Theory of Constraints" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="395" width="160" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="fw_constraint" value="Each framework enforces&lt;br&gt;unique epistemic constraint:&lt;br&gt;&lt;br&gt;F10 Bayesian: MUST assign&lt;br&gt;  P(X)=0.35±0.1, NO vague&lt;br&gt;  &quot;likely&quot; / &quot;possibly&quot;&lt;br&gt;&lt;br&gt;F07 First Principles: MUST&lt;br&gt;  break ALL assumptions,&lt;br&gt;  rebuild from axioms&lt;br&gt;&lt;br&gt;KL(F_i ‖ F_j) &gt; ε &gt; 0&lt;br&gt;→ violates Martingale C2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="450" width="170" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="fw_kl" value="Guarantees:&lt;br&gt;KL(F_i ‖ F_j) &gt; ε &gt; 0&lt;br&gt;→ Violates Martingale&lt;br&gt;   Condition 2&lt;br&gt;(identical priors)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=9;fontStyle=1;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="495" width="160" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- ===== T1-T12 ABLATION (compact) ===== -->
+        <mxCell id="abl_group" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#999;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="575" width="370" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_label" value="12 Ablation Configs (Proposal §7.4)" style="text;html=1;fontSize=11;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a1a2e;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="580" width="200" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t1" value="T1 FULL (baseline)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="600" width="100" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t2" value="T2 NO_PROFESSOR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="600" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t3" value="T3 NO_ANON" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1540" y="600" width="90" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t4" value="T4 ANTI_EDWS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="630" width="100" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t5" value="T5 CORTEX_STYLE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="630" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t6" value="T6 SPARSE_P0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1540" y="630" width="90" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t7" value="T7 SPARSE_RANDOM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="660" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t8" value="T8 FULLY_CONNECTED" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="660" width="130" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t9" value="T9 MAJORITY_VOTE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="690" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t10" value="T10 NO_TEMPORAL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="690" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t11" value="T11 5_FRAMEWORKS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="720" width="110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="abl_t12" value="T12 RANDOM_PERSONAS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="720" width="130" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- ===== SYCOPHANCY MITIGATION ===== -->
+        <mxCell id="syco_box" value="4-Type Sycophancy Mitigation:&lt;br&gt;① Identity → Anonymization (P1, P2)&lt;br&gt;② Majority → Null Graph P0 + Sparse&lt;br&gt;③ Pressure → DEFEND/REVISE/CONCEDE constraints&lt;br&gt;④ Temporal Drift → EQM Consistency tracking" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="800" width="370" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- ===== DATASETS ===== -->
+        <mxCell id="ds_box" value="8 Datasets: MATH-500 · GPQA-Diamond · ARC-Challenge · HotpotQA · MMLU-Pro · BIG-Bench-Hard · TempQuestions · FreshQA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="880" width="370" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- ===== 8 DATASETS ===== -->
+        <mxCell id="martingale_box" value="Martingale Breaking:&lt;br&gt;C1 (symmetric update) → Professor Adversarius + EQM selective pressure&lt;br&gt;C2 (identical priors) → 17 frameworks with KL(Fi‖Fj) &gt; ε" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;fontStyle=1;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="920" width="370" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ===== DATA FLOW ARROWS (vertical between layers) ===== -->
+        <mxCell id="a_input_orch" value="DebateRequest" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="160" as="sourcePoint" />
+            <mxPoint x="600" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_orch_p0" value="Phase-specific dispatch" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="255" as="sourcePoint" />
+            <mxPoint x="600" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_p0_p1" value="List Proposals {Content, ReasoningTrace}" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="380" as="sourcePoint" />
+            <mxPoint x="600" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_p1_p2" value="List Proposals {Content, Justification}" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="505" as="sourcePoint" />
+            <mxPoint x="600" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_p2_p3" value="List Critique {TargetID, Weaknesses[]}" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="640" as="sourcePoint" />
+            <mxPoint x="600" y="655" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_p3_eqm" value="List Responses {Stance, Evidence}" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="785" as="sourcePoint" />
+            <mxPoint x="600" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_eqm_judge" value="Qualified proposals → Judge" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="890" as="sourcePoint" />
+            <mxPoint x="600" y="905" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ===== LLM CALLS ===== -->
+        <mxCell id="llm_arrow" value="All LLM calls → LiteLLM → Nemotron" style="text;html=1;fontSize=10;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#b85450;align=right;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="130" width="200" height="15" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

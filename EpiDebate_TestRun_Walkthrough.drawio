@@ -1,0 +1,255 @@
+<mxfile host="app.diagrams.net" modified="2026-04-12T16:00:00.000Z" agent="EpiDebate" version="26.0">
+  <diagram id="test-run-walkthrough" name="EpiDebate Test Run Walkthrough">
+    <mxGraphModel dx="2200" dy="1600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="3000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="EpiDebate Test Run — Concrete Example Walkthrough" style="text;html=1;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#1a1a2e;" vertex="1" parent="1">
+          <mxGeometry x="200" y="10" width="1200" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Topic: Should nuclear energy be expanded as a primary solution to climate change? | Domain: energy_policy | 3 Agents | T1 FULL" style="text;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#555;" vertex="1" parent="1">
+          <mxGeometry x="100" y="45" width="1400" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="input_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="1500" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="input_label" value="INPUT" style="text;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a3a6c;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="83" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="input_topic" value="&lt;b&gt;DebateTopic&lt;/b&gt;&lt;br&gt;ID: test-001 | Question: Should nuclear energy be expanded...? | Domain: energy_policy | GroundTruth: Yes, with safety oversight" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="108" width="700" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="input_config" value="&lt;b&gt;Config (T1 FULL)&lt;/b&gt;&lt;br&gt;Agents: 3 | FW: [F01, F10, F17] | Phases: Null→Sparse→Star→EDWS→Judge&lt;br&gt;EQM Threshold: 0.3 | Alpha: 0.1 | KL: 2.0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="780" y="108" width="350" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="input_complexity" value="&lt;b&gt;Complexity Score: 8/10&lt;/b&gt;&lt;br&gt;LLM: Multi-domain question...&lt;br&gt;→ Use all 3 frameworks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="108" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="input_llm" value="1 LLM call" style="text;html=1;fontSize=9;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#b85450;align=right;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="83" width="80" height="15" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a_input_agents" value="" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="180" as="sourcePoint" />
+            <mxPoint x="600" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="agents_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="200" width="1500" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="agents_label" value="AGENT CREATION — Round-Robin Framework + Alternating Stance + 768-dim BeliefState" style="text;html=1;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#2d6a2d;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="203" width="600" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="agent0" value="&lt;b&gt;agent_0&lt;/b&gt; | F01 Critical Thinking | Stance: PRO | DEFEND" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="225" width="370" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="agent1" value="&lt;b&gt;agent_1&lt;/b&gt; | F10 Bayesian | Stance: CON | REVISE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="445" y="225" width="350" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="agent2" value="&lt;b&gt;agent_2&lt;/b&gt; | F17 Theory of Constraints | Stance: NEUTRAL | CONCEDE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="810" y="225" width="390" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a_agents_p0" value="" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="270" as="sourcePoint" />
+            <mxPoint x="600" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="p0_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="295" width="1500" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_title" value="PHASE 0: Null Graph — Independent Proposals" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#2d6a2d;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="298" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_meta" value="3 LLM calls + 3 Embedding calls | Topology: Null (fully disconnected) | Adjacency: [[0,0,0],[0,0,0],[0,0,0]]" style="text;html=1;fontSize=9;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#2d6a2d;align=left;" vertex="1" parent="1">
+          <mxGeometry x="470" y="300" width="500" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_in" value="&lt;b&gt;INPUT:&lt;/b&gt; Framework prompt + Epistemic Constraint + Topic + Stance. NO visible arguments." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="320" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_out0" value='&lt;b&gt;agent_0 [F01, PRO]:&lt;/b&gt;&lt;br&gt;"Applying critical thinking: lifecycle emissions 12g vs 820g CO2/kWh. France 70% nuclear at 58g CO2/kWh. Capacity factor: nuclear 92.5% vs solar 25%"&lt;br&gt;&lt;b&gt;Evidence:&lt;/b&gt; [emissions data, France, capacity factor] | &lt;b&gt;Trace:&lt;/b&gt; "From a Critical Thinking perspective..." | ArgType: proposal' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="358" width="480" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_out1" value='&lt;b&gt;agent_1 [F17, NEUTRAL]:&lt;/b&gt;&lt;br&gt;"Applying Theory of Constraints: binding constraint is waste management. 400,000 tons spent fuel. Finland Onkalo first permanent repository. Russia BN-800 fast breeder operational"&lt;br&gt;&lt;b&gt;Evidence:&lt;/b&gt; [400k tons, Onkalo, BN-800] | &lt;b&gt;Trace:&lt;/b&gt; "Using Theory of Constraints..." | ArgType: proposal' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="555" y="358" width="480" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_out2" value='&lt;b&gt;agent_2 [F01, PRO]:&lt;/b&gt;&lt;br&gt;(Round-robin wraps to F01 again)&lt;br&gt;"Applying critical thinking: lifecycle emissions 12g vs 820g CO2/kWh..."&lt;br&gt;&lt;b&gt;Evidence:&lt;/b&gt; [emissions, France, capacity] | ArgType: proposal' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c3e6cb;strokeColor=#82b366;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="358" width="480" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_output" value="OUTPUT: 3 ArgProposal {Content, Evidence, ReasoningTrace, Embedding 768-dim, Stance}" style="text;html=1;fontSize=10;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#2d6a2d;align=right;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="320" width="480" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a_p0_p1" value="3 proposals + 3 embeddings" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="470" as="sourcePoint" />
+            <mxPoint x="600" y="495" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="p1_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="495" width="1500" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_title" value="PHASE 1: Sparse Random k=2 + Anonymization — Calibration" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a3a6c;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="498" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_meta" value="3 LLM calls | Topology: Sparse Random k=2 (Fisher-Yates) | Anonymized" style="text;html=1;fontSize=9;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#1a3a6c;align=left;" vertex="1" parent="1">
+          <mxGeometry x="470" y="500" width="400" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_in" value="&lt;b&gt;INPUT:&lt;/b&gt; Own Phase 0 proposal + 2 anonymous peer proposals (IDs removed). Prompt: Did reading these change your view?" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="520" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_out0" value='&lt;b&gt;agent_0: CHANGED&lt;/b&gt;&lt;br&gt;"After reviewing peers, I maintain nuclear should be expanded but emphasize safety protocols. Gen IV reduces meltdown risk."&lt;br&gt;&lt;b&gt;Justification:&lt;/b&gt; "Peer CON argument about safety risks is valid but addressable with modern designs" | ArgType: calibration' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="558" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_out1" value='&lt;b&gt;agent_1: CHANGED&lt;/b&gt;&lt;br&gt;"After reviewing peers, I maintain nuclear should be expanded but emphasize safety protocols..."&lt;br&gt;&lt;b&gt;Justification:&lt;/b&gt; "Peer CON argument about safety risks is valid..." | ArgType: calibration' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="555" y="558" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_out2" value='&lt;b&gt;agent_2: CHANGED&lt;/b&gt;&lt;br&gt;"After reviewing peers, I maintain nuclear should be expanded but emphasize safety protocols..."&lt;br&gt;&lt;b&gt;Justification:&lt;/b&gt; "Peer CON argument about safety risks is valid..." | ArgType: calibration' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b8d4f0;strokeColor=#6c8ebf;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="558" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_output" value="OUTPUT: 3 ArgCalibration {Content, Justification, Stance=PRO} | 3/3 changed" style="text;html=1;fontSize=10;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a3a6c;align=right;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="520" width="480" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a_p1_p2" value="6 proposals {Content, Evidence, Justification}" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="645" as="sourcePoint" />
+            <mxPoint x="600" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="p2_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="670" width="1500" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_title" value="PHASE 2: Star — Professor Adversarius Critiques" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#6c1a1a;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="673" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_meta" value="3 LLM calls | Topology: Star (Hub=Professor, Spokes=3 agents) | Each agent gets ONLY own critique" style="text;html=1;fontSize=9;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#6c1a1a;align=left;" vertex="1" parent="1">
+          <mxGeometry x="470" y="675" width="500" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_in" value='&lt;b&gt;INPUT:&lt;/b&gt; Agent anonymous proposal + Hard Constraints: (1) &amp;gt;= 2 weaknesses, (2) No "agree completely", (3) No "needs more research", (4) Reference specific parts, (5) Actionable suggestions' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4b0ad;strokeColor=#b85450;fontSize=10;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="695" width="480" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c0" value='&lt;b&gt;Critique for agent_0:&lt;/b&gt;&lt;br&gt;"Strong economic case but suffers from two critical weaknesses..."&lt;br&gt;&lt;b&gt;W1:&lt;/b&gt; Uncritical assumption of economies of scale in reactor costs&lt;br&gt;&lt;b&gt;W2:&lt;/b&gt; Misleading use of France — unresolved waste storage&lt;br&gt;AgentID: professor_adversarius | ArgType: critique' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4b0ad;strokeColor=#b85450;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="738" width="480" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c1" value='&lt;b&gt;Critique for agent_1:&lt;/b&gt;&lt;br&gt;"Bayesian analysis has precise probabilities but prior lacks justification..."&lt;br&gt;&lt;b&gt;W1:&lt;/b&gt; Unjustified prior P(success)=0.35 without sensitivity analysis&lt;br&gt;&lt;b&gt;W2:&lt;/b&gt; Binary framing ignores spectrum of outcomes&lt;br&gt;AgentID: professor_adversarius | ArgType: critique' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4b0ad;strokeColor=#b85450;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="555" y="738" width="480" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c2" value='&lt;b&gt;Critique for agent_2:&lt;/b&gt;&lt;br&gt;"Constraint analysis identifies waste as bottleneck but overlooks regulatory timelines..."&lt;br&gt;&lt;b&gt;W1:&lt;/b&gt; Incorrect binding constraint — regulatory exceeds waste&lt;br&gt;&lt;b&gt;W2:&lt;/b&gt; Transitional framing contradicts 10-15yr timeline&lt;br&gt;AgentID: professor_adversarius | ArgType: critique' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4b0ad;strokeColor=#b85450;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="738" width="480" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_output" value="OUTPUT: 3 ArgCritique {Content, Weaknesses[], TargetAgentID} from professor_adversarius" style="text;html=1;fontSize=10;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#6c1a1a;align=right;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="695" width="480" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a_p2_p3" value="3 critiques {Weaknesses[], TargetAgentID}" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="845" as="sourcePoint" />
+            <mxPoint x="600" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="p3_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="870" width="1500" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_title" value="PHASE 3: EDWS k=3 — DEFEND / REVISE / CONCEDE" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#4a1a6c;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="873" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_meta" value="6 LLM calls (2 rounds) | Topology: EDWS k=3 (W=1-CosSim, connect to 3 most distant peers)" style="text;html=1;fontSize=9;fontStyle=2;fillColor=none;strokeColor=none;fontColor=#4a1a6c;align=left;" vertex="1" parent="1">
+          <mxGeometry x="470" y="875" width="500" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_in" value="&lt;b&gt;INPUT:&lt;/b&gt; 3 EDWS peers (most diverse) + Own critique from Professor + Own original proposal. DEFEND: keep stance. REVISE: MUST cite critique. CONCEDE: MUST explain, no equivocation." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4c4e0;strokeColor=#9673a6;fontSize=10;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="895" width="480" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r0" value='&lt;b&gt;agent_0 [DEFEND, PRO]:&lt;/b&gt;&lt;br&gt;"I maintain nuclear should be expanded. Addressing cost overrun: South Korea APR-1400 built on budget in UAE (Barakah). SMR factory production model."&lt;br&gt;&lt;b&gt;Evidence:&lt;/b&gt; [Barakah, SMR, Korea] | Stance: PRO (kept original)' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4c4e0;strokeColor=#9673a6;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="938" width="480" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r1" value='&lt;b&gt;agent_1 [REVISE, NEUTRAL]:&lt;/b&gt;&lt;br&gt;"I concede the critique correctly identifies regulatory timelines, not waste, as the primary binding constraint. 10-15yr timeline is incompatible with climate urgency."&lt;br&gt;&lt;b&gt;Evidence:&lt;/b&gt; [China 5yr, Korea, political vs technological] | Stance: NEUTRAL' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4c4e0;strokeColor=#9673a6;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="555" y="938" width="480" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r2" value='&lt;b&gt;agent_2 [CONCEDE, NEUTRAL]:&lt;/b&gt;&lt;br&gt;"I concede regulatory timelines, not waste, is the binding constraint. China AP1000 in 5 years. I concede transitional framing was internally inconsistent."&lt;br&gt;&lt;b&gt;Evidence:&lt;/b&gt; [China, Korea, distinction] | Stance: NEUTRAL' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4c4e0;strokeColor=#9673a6;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="938" width="480" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_output" value="OUTPUT: 6 ArgResponse {Content, Stance, Evidence, Justification=Constraint}" style="text;html=1;fontSize=10;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#4a1a6c;align=right;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="895" width="480" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a_p3_eqm" value="18 arguments + embeddings" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="1045" as="sourcePoint" />
+            <mxPoint x="600" y="1070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="eqm_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1070" width="1500" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_title" value="EQM SCORING — Evidence Quality Matrix (18 LLM-as-Judge calls)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#6c5a00;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1073" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_formula" value="&lt;b&gt;EQM(p) = 0.4*Resilience + 0.3*Breadth + 0.2*ArgQuality + 0.1*Consistency&lt;/b&gt;&lt;br&gt;Resilience (embedding cos dist to opposing) | Breadth (LLM perspective coverage)&lt;br&gt;ArgQuality (LLM logical coherence) | Consistency (embedding sim to own past)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1098" width="500" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_scores" value="&lt;b&gt;Example Scores:&lt;/b&gt;&lt;br&gt;Phase 0: R=0.500 B=0.700 Q=0.800 C=1.000 = EQM 0.670 QUALIFIED&lt;br&gt;Phase 3: R=0.254 B=0.700 Q=0.800 C=1.000 = EQM 0.571 QUALIFIED&lt;br&gt;&lt;b&gt;All 18 QUALIFIED | Average: 0.632&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1098" width="350" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_llm" value='&lt;b&gt;LLM Call:&lt;/b&gt;&lt;br&gt;INPUT: "Score argument on two dimensions..."&lt;br&gt;OUTPUT: {"breadth": 0.7, "quality": 0.8}' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="950" y="1098" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eqm_filter" value="Filter: EQM &lt; 0.3 removed&lt;br&gt;All 18 passed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6a6;strokeColor=#d6b656;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="1098" width="130" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a_eqm_judge" value="Qualified proposals" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#333;strokeWidth=2;fontSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="1180" as="sourcePoint" />
+            <mxPoint x="600" y="1205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="judge_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1205" width="1500" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_title" value="JUDGE SYNTHESIZER (1 LLM call)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#1a1a2e;align=left;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1208" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_in" value="&lt;b&gt;INPUT:&lt;/b&gt; 3 Phase 0 proposals + 3 Phase 1 calibrations + 3 Phase 2 critiques + 6 Phase 3 responses + EQM scores&lt;br&gt;&lt;b&gt;Rules:&lt;/b&gt; Do NOT select winner | Synthesize BEST ELEMENTS | PRESERVE dissent | Core Rec HIGH conf only" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1233" width="700" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_summary" value='&lt;b&gt;Executive Summary:&lt;/b&gt;&lt;br&gt;"The debate reveals a complex landscape spanning economics, safety, waste management, and climate urgency. PRO arguments emphasize baseload stability and France success. CON arguments highlight cost overruns and waste storage. Theory of Constraints identifies regulatory bottlenecks as primary barrier."' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=9;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1288" width="700" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_recs" value='&lt;b&gt;Core Recommendations (conf &amp;gt;= 0.7):&lt;/b&gt;&lt;br&gt;1. [Phase 3, conf=0.85] Nuclear as part of diversified strategy, not sole solution&lt;br&gt;2. [Phase 2, conf=0.78] Regulatory reform is primary bottleneck&lt;br&gt;3. [Phase 0, conf=0.72] Gen IV reactor designs address most safety concerns' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1378" width="700" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="judge_conclusion" value='&lt;b&gt;Conclusion:&lt;/b&gt;&lt;br&gt;"Nuclear energy should be expanded as one component of a diversified climate strategy, but only after regulatory reform to reduce the implementation timeline."&lt;br&gt;&lt;br&gt;&lt;b&gt;Confidence: 0.78&lt;/b&gt;' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1233" width="350" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="judge_dissent" value='&lt;b&gt;Dissenting Views:&lt;/b&gt;&lt;br&gt;agent_1 [CON, strength=0.75]:&lt;br&gt;"Bayesian analysis suggests P(success)=0.35, cost overruns consistently exceed projections."&lt;br&gt;&lt;br&gt;&lt;b&gt;Confidence Map:&lt;/b&gt;&lt;br&gt;nuclear_as_partial: 0.85 | regulatory: 0.78&lt;br&gt;gen4_safety: 0.72 | cost: 0.45 | waste: 0.55' style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666;fontSize=9;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1348" width="350" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="judge_metrics" value="&lt;b&gt;FINAL METRICS&lt;/b&gt;&lt;br&gt;&lt;br&gt;EQM Average: 0.632&lt;br&gt;RAD Score: 0.000&lt;br&gt;ECS Score: 0.500&lt;br&gt;&lt;br&gt;STI: 0.302 (low = good)&lt;br&gt;EDR: 1&lt;br&gt;&lt;br&gt;&lt;b&gt;Total LLM Calls: 41&lt;/b&gt;&lt;br&gt;&lt;b&gt;Total Arguments: 18&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="1233" width="200" height="210" as="geometry" />
+        </mxCell>
+
+        <mxCell id="belief_box" value="&lt;b&gt;Belief Update (after each phase)&lt;/b&gt;&lt;br&gt;B_i(t+1) = B_i(t) + a * Sum[B_j(t) - B_i(t)]&lt;br&gt;a=0.1 | KL limit=2.0 | Clamp [0,1]&lt;br&gt;Phase 0 (Null): no update&lt;br&gt;Phase 1 (Sparse k=2): small&lt;br&gt;Phase 2 (Star): small&lt;br&gt;Phase 3 (EDWS k=3): larger" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="1233" width="180" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="syco_box" value="&lt;b&gt;Sycophancy Detection&lt;/b&gt;&lt;br&gt;(after each phase)&lt;br&gt;Identity: low | Majority: 0.2&lt;br&gt;Pressure: 0.0 | Temporal: low&lt;br&gt;&lt;b&gt;STI = 0.302&lt;/b&gt; (resists sycophancy)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=9;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="1355" width="180" height="88" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,175 @@
+<mxfile host="app.diagrams.net" version="24.0.0">
+  <diagram name="Pipeline" id="pipe">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="700">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Kh&#432;&#417;ng &#8212; Data Flow Pipeline&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="400" y="10" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;Call Order in An&#8217;s Engine&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="30" y="45" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;Each Phase&lt;/b&gt;&#xa;1. EQM.ScoreBatch()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="70" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;Each Phase&lt;/b&gt;&#xa;2. Sycophancy.Detect()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="210" y="70" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;Phase 4&lt;/b&gt;&#xa;3. RAD.Compute()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="410" y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;Phase 4&lt;/b&gt;&#xa;4. Judge.Synthesize()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="580" y="70" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="rounded=0;strokeColor=#666666;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="rounded=0;strokeColor=#666666;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="rounded=0;strokeColor=#666666;" edge="1" parent="1" source="6" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;b&gt;EQM Scoring&lt;/b&gt;&#xa;metrics/eqm.go" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="130" width="140" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="&lt;b&gt;Input&lt;/b&gt;&#xa;[]*Argument" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="175" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="&lt;b&gt;Resilience&lt;/b&gt;&#xa;w=0.4&#xa;cosDist to opposing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="155" y="175" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&lt;b&gt;Breadth&lt;/b&gt;&#xa;w=0.3&#xa;len(evidence)/5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="290" y="175" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="&lt;b&gt;ArgQuality&lt;/b&gt;&#xa;w=0.2&#xa;len(content)/500" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="415" y="175" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="&lt;b&gt;Consistency&lt;/b&gt;&#xa;w=0.1&#xa;cosSim to own args" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="550" y="175" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="&lt;b&gt;Composite&lt;/b&gt;&#xa;0.4R + 0.3B + 0.2Q + 0.1C" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="250" y="245" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="&lt;b&gt;Output&lt;/b&gt;&#xa;[]*EQMScore { Composite, Qualified &#x2265; 0.3 }" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="200" y="300" width="300" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ea1" style="rounded=0;strokeColor=#9673a6;" edge="1" parent="1" source="11" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea2" style="rounded=0;strokeColor=#9673a6;" edge="1" parent="1" source="16" target="17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="&lt;b&gt;Sycophancy Detection&lt;/b&gt;&#xa;metrics/sycophancy.go" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="360" width="200" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="&lt;b&gt;Input&lt;/b&gt;&#xa;agent + args + allArgs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="405" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="&lt;b&gt;Identity (I)&lt;/b&gt;&#xa;Stance flip rate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="185" y="400" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="&lt;b&gt;Majority (C)&lt;/b&gt;&#xa;Match majority?&#xa;Evidence check" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="310" y="395" width="115" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="&lt;b&gt;Pressure (R)&lt;/b&gt;&#xa;Flip under pressure&#xa;in 2nd half" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="440" y="395" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="&lt;b&gt;Temporal (S)&lt;/b&gt;&#xa;Embedding drift&#xa;acceleration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="575" y="395" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="&lt;b&gt;T = I &#xd7; (C+&#x3b5;) &#xd7; (R+&#x3b5;) &#xd7; (S+&#x3b5;)&lt;/b&gt;&#xa;overall = min(1.0, T),  flagged if T &#x2265; 0.7" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="230" y="465" width="280" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="&lt;b&gt;Output&lt;/b&gt;&#xa;*SycophancyReport { Types, Overall, Flagged }" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="230" y="520" width="280" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eb1" style="rounded=0;strokeColor=#9673a6;" edge="1" parent="1" source="21" target="22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb2" style="rounded=0;strokeColor=#9673a6;" edge="1" parent="1" source="26" target="27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="&lt;b&gt;RAD Calculation&lt;/b&gt;&#xa;metrics/rad.go" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="720" y="130" width="160" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="&lt;b&gt;Input&lt;/b&gt;&#xa;[]*Argument (d=768)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="175" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="&lt;b&gt;PCA&lt;/b&gt;&#xa;d=768&#x2192;10&#xa;Power iteration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="870" y="175" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="&lt;b&gt;Convex Hull&lt;/b&gt;&#xa;Facet enumeration&#xa;Simplex decomposition" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="870" y="240" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="&lt;b&gt;Normalize&lt;/b&gt;&#xa;min(1.0, volume)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="880" y="310" width="120" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="&lt;b&gt;Output&lt;/b&gt;&#xa;float64 RAD &#x2208; [0,1]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="880" y="360" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ec1" style="rounded=0;strokeColor=#9673a6;" edge="1" parent="1" source="31" target="32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec2" style="rounded=0;strokeColor=#9673a6;" edge="1" parent="1" source="32" target="33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec3" style="rounded=0;strokeColor=#9673a6;" edge="1" parent="1" source="33" target="34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec4" style="rounded=0;strokeColor=#9673a6;" edge="1" parent="1" source="34" target="35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="40" value="&lt;b&gt;Judge Synthesis&lt;/b&gt;&#xa;judge/synthesizer.go" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="720" y="420" width="170" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="41" value="&lt;b&gt;Input&lt;/b&gt;&#xa;*DebateSession" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="465" width="120" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="42" value="Filter EQM&#xa;qualified args" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="520" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="43" value="LLM synthesis&#xa;temp=0.3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="575" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="44" value="&lt;b&gt;JudgeVerdict&lt;/b&gt;&#xa;Summary, Conclusion&#xa;Confidence, EQMAvg" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="870" y="565" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ed1" style="rounded=0;strokeColor=#d79b00;" edge="1" parent="1" source="41" target="42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed2" style="rounded=0;strokeColor=#d79b00;" edge="1" parent="1" source="42" target="43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed3" style="rounded=0;strokeColor=#d79b00;" edge="1" parent="1" source="43" target="44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="50" value="&lt;b&gt;Frameworks F11-F17&lt;/b&gt;&#xa;framework/" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="30" y="580" width="160" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="51" value="&lt;b&gt;baseFramework&lt;/b&gt;&#xa;id, name, category&#xa;epistemicConstraint" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="625" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="52" value="&lt;b&gt;GeneratePrompt()&lt;/b&gt;&#xa;&#x2192; LLM prompt" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="195" y="625" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="53" value="&lt;b&gt;ParseResponse()&lt;/b&gt;&#xa;&#x2192; {Content, Stance,&#xa;   Evidence}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="350" y="620" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="54" value="&lt;b&gt;F11&lt;/b&gt; Contrarian&#xa;(shared with An)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="690" width="130" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="55" value="&lt;b&gt;F12-F17&lt;/b&gt;&#xa;6 generative frameworks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="180" y="690" width="150" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="ef1" style="rounded=0;strokeColor=#82b366;" edge="1" parent="1" source="51" target="52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ef2" style="rounded=0;strokeColor=#82b366;" edge="1" parent="1" source="52" target="53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,41 @@
+# Binaries
+/epidebate
+/cmd/epidebate/epidebate
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+
+# Data & logs
+data/raw/*
+data/processed/*
+data/results/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/results/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Experiment outputs
+wandb/
+mlruns/
+
+# Temporal
+temporal-*
+
+# Temp files
+temp_pages/
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
